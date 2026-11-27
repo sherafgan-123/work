@@ -8,7 +8,7 @@ import { SectionHead } from "../components/SectionHead";
 import { Testimonials } from "../components/Testimonials";
 import { CaseCard, type CardVariant } from "../components/CaseCard";
 import { caseStudies, featuredSlugs } from "../data/caseStudies";
-import { otherIndustries, outcomes, principles, priorityIndustries, problems } from "../data/services";
+import { otherIndustries, outcomes, principles, priorityIndustries, problems, services } from "../data/services";
 import type { PhotoKey } from "../data/types";
 import pages from "../data/pages.json";
 import portrait480 from "../assets/portrait-480.webp";
@@ -90,6 +90,34 @@ export function Home() {
               <p>A company inside the industry sells its own service. I map its best-fit buyers and open the booking conversation.</p>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="services-title">
+        <div className="container">
+          <Reveal>
+            <SectionHead
+              eyebrow="Services"
+              title={<span id="services-title">Eight ways to turn a target market into <em>qualified pipeline.</em></span>}
+              lead="From research and outreach to the search and social presence buyers check before they reply. Pick one, or work with me across all of it."
+            />
+          </Reveal>
+          <ul className="service-grid">
+            {services.map((s, i) => (
+              <li key={s.id}>
+                <Reveal delay={(i % 4) * 50}>
+                  <Link to={`/services#${s.id}`} className="service-card">
+                    <span className="num">0{i + 1}</span>
+                    <h3>{s.title}</h3>
+                    <p>{s.lead}</p>
+                  </Link>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
+          <p className="section-link">
+            <ButtonLink to="/services" variant="secondary">See all services</ButtonLink>
+          </p>
         </div>
       </section>
 

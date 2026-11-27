@@ -82,7 +82,7 @@ export function Hero() {
           </h1>
           <p className="hero-lead rise">
             I help AI, SaaS and IT companies find the right accounts, reach the decision-makers and build a pipeline they can
-            see, through research-led LinkedIn and email outreach.
+            see, through research-led LinkedIn and email outreach, backed by SEO and social media that make buyers want to reply.
           </p>
           <div className="hero-actions rise">
             <BookButton variant="light" />
