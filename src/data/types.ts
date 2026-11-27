@@ -68,5 +68,6 @@ export interface Service {
   problem: string;
   deliver: string[];
   outcome: string;
-  caseSlug: string;
+  /** Slug of a case study that shows the service in practice. Omit when none exists yet. */
+  caseSlug?: string;
 }

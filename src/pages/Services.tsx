@@ -17,10 +17,10 @@ export function Services() {
         <div className="container split-hero">
           <div>
             <p className="eyebrow">Services</p>
-            <h1>Six ways I turn a target market into <em>qualified pipeline.</em></h1>
+            <h1>Eight ways I turn a target market into <em>qualified pipeline.</em></h1>
             <p className="hero-lead">
-              Pick one part of the outbound engine or work with me across all of it. Each service is built around an outcome for
-              your sales team, not a list of activities.
+              Pick one part of the outbound engine, add search and social so buyers find a company worth replying to, or work with
+              me across all of it. Each service is built around an outcome for your sales team, not a list of activities.
             </p>
             <div className="hero-actions"><BookButton variant="light" /></div>
           </div>
@@ -31,7 +31,7 @@ export function Services() {
       <section className="section" aria-label="Services">
         <div className="container service-list">
           {services.map((s, i) => {
-            const c = getCase(s.caseSlug);
+            const c = s.caseSlug ? getCase(s.caseSlug) : undefined;
             return (
               <Reveal key={s.id}>
                 <article className="service" id={s.id}>

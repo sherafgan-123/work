@@ -34,7 +34,7 @@ const jsonLd = JSON.stringify({
       jobTitle: "B2B Growth & Pipeline Strategist",
       url: `${siteUrl}/`,
       address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
-      knowsAbout: ["B2B lead generation", "LinkedIn outreach", "Appointment setting", "Outbound sales strategy", "Pipeline development"],
+      knowsAbout: ["B2B lead generation", "LinkedIn outreach", "Appointment setting", "Outbound sales strategy", "Pipeline development", "SEO", "Social media management"],
     },
     {
       "@type": "ProfessionalService",
@@ -43,7 +43,7 @@ const jsonLd = JSON.stringify({
       url: `${siteUrl}/`,
       founder: { "@id": `${siteUrl}/#person` },
       areaServed: ["United States", "Canada", "United Kingdom"],
-      serviceType: ["B2B lead generation", "LinkedIn and email outreach", "Appointment setting", "Pipeline development"],
+      serviceType: ["B2B lead generation", "LinkedIn and email outreach", "Appointment setting", "Pipeline development", "SEO", "Social media management"],
     },
   ],
 });

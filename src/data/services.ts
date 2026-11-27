@@ -85,6 +85,35 @@ export const services: Service[] = [
     outcome: "A focused plan that shows what to change first.",
     caseSlug: "it-services-firm",
   },
+  {
+    id: "seo",
+    title: "SEO",
+    lead: "Make your company the obvious answer when a buyer searches for what you sell, before they ever see a cold message.",
+    forWho: "B2B companies whose outreach works but whose website brings in almost no enquiries of its own.",
+    problem: "Prospects check your site after the first message. If it does not rank, does not load well or does not explain what you do, trust drops before the reply is written.",
+    deliver: [
+      "Keyword research mapped to what your buyers actually search for",
+      "Technical and on-page audit with a prioritised fix list",
+      "Service and landing page copy written to rank and to convert",
+      "Monthly tracking in Search Console and Analytics with a plain-English report",
+    ],
+    outcome: "A website that supports outbound and brings in enquiries on its own.",
+  },
+  {
+    id: "social-media-management",
+    title: "Social Media Management",
+    lead: "Keep your company visible to the buyers you are reaching, with pages they can check and content worth a follow.",
+    forWho: "Founders and sales teams whose LinkedIn and social pages are quiet, inconsistent or managed by whoever has time.",
+    problem: "Buyers look at your profile before they answer. An empty or dated page undoes a good message.",
+    deliver: [
+      "Content calendar planned around your buyers and sales priorities",
+      "Posts, carousels and short videos written and designed for LinkedIn, Instagram and Facebook",
+      "Profile and page optimisation so every visit supports the sale",
+      "Comment and inbox handling, with a monthly report on reach and engagement",
+    ],
+    outcome: "A consistent presence that warms up outreach and keeps your company in view between conversations.",
+    caseSlug: "luxury-travel-company",
+  },
 ];
 
 export const principles = [
@@ -126,6 +155,7 @@ export const toolGroups = [
   { title: "Prospect research", items: ["LinkedIn Sales Navigator", "Apollo.io", "Clay", "Hunter.io", "Snov.io"] },
   { title: "Outreach", items: ["Lemlist", "LinkedIn outreach", "Email follow-up", "Re-engagement"] },
   { title: "CRM and tracking", items: ["HubSpot CRM", "Zoho CRM", "Google Sheets", "Campaign analytics"] },
+  { title: "SEO and social", items: ["Google Search Console", "Google Analytics", "Ahrefs / Semrush", "Meta Business Suite", "Buffer", "Canva"] },
 ];
 
 export const stages = [
